@@ -1,0 +1,18 @@
+.app-shell {
+  display: flex;
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--s900);
+}
+
+.app-main {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 700px) {
+  .app-shell { flex-direction: column; }
+  .app-main { order: -1; }
+}

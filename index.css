@@ -1,0 +1,47 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --s900: #0e1822;
+  --s800: #162030;
+  --s700: #1e2e42;
+  --s600: #273d56;
+  --s500: #2d4a6b;
+  --s400: #3d5f84;
+  --s300: #5a7fa0;
+  --s200: #8aaec8;
+  --s100: #c2d8e8;
+  --tx0: #f2f5f8;
+  --tx1: #dde6ed;
+  --tx2: #c2d0da;
+  --ln:  #1e2e42;
+  --ln2: #273d56;
+  --grn-bg: #0a1f16;
+  --grn-tx: #68c49a;
+  --amb-bg: #1a1408;
+  --amb-tx: #c8a052;
+  --inf-bg: #0a1520;
+  --inf-tx: #68a0c4;
+  --font: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --radius: 8px;
+  --radius-sm: 6px;
+}
+
+html, body, #root {
+  height: 100%;
+  background: var(--s900);
+  color: var(--tx0);
+  font-family: var(--font);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+input, select, button, textarea {
+  font-family: var(--font);
+}
+
+a { color: inherit; text-decoration: none; }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--ln2); border-radius: 2px; }

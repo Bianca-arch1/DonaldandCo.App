@@ -1,0 +1,29 @@
+.drop-zone {
+  border: 1px dashed var(--ln2);
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  overflow: hidden;
+  background: var(--s700);
+  min-height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.drop-zone:hover { border-color: var(--s300); }
+.drop-zone.scanning { cursor: default; }
+.drop-inner { padding: 26px 20px; }
+.drop-icon { font-size: 26px; color: var(--s300); display: block; margin-bottom: 8px; }
+.drop-txt { font-size: 13px; color: var(--tx1); }
+.drop-sub { font-size: 11px; color: var(--tx2); margin-top: 3px; }
+.scan-state { padding: 20px; width: 100%; }
+.scan-label { font-size: 12px; color: var(--tx2); margin-bottom: 8px; }
+.scan-progress { height: 2px; background: var(--s600); border-radius: 1px; overflow: hidden; }
+.scan-bar { height: 100%; background: var(--s300); border-radius: 1px; transition: width 0.15s linear; }
+.preview-img { width: 100%; max-height: 120px; object-fit: cover; border-radius: 6px; margin-top: 10px; }
+.ai-result { background: var(--s700); border: 0.5px solid var(--ln2); border-radius: 7px; padding: 12px; margin-top: 10px; }
+.ai-tag { display: inline-flex; align-items: center; gap: 4px; font-size: 10px; color: var(--s200); background: var(--s600); border: 0.5px solid var(--ln2); border-radius: 4px; padding: 2px 7px; margin-bottom: 8px; }
+.ai-confidence { display: flex; align-items: center; gap: 5px; font-size: 11px; color: var(--tx2); margin-bottom: 10px; }
+.conf-dot { width: 5px; height: 5px; border-radius: 50%; background: #3a8c68; display: inline-block; }
+.save-confirm { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--grn-tx); background: var(--grn-bg); border-radius: 6px; padding: 10px 12px; margin-top: 10px; }
